@@ -47,12 +47,12 @@ function Row({
     <div
       ref={(node) => drag(drop(node))}
       className={`
-        border-2 p-2 mb-2 cursor-move transition-all
+        border-2 p-2 mb-2 cursor-move transition-all bg-linear-to-r from-red-500 to-gray-500 rounded-xl
         ${isDragging ? 'opacity-40 scale-95' : 'opacity-100'}
         ${isOver ? 'border-red-500 bg-red-50' : 'border-red-400 bg-white'}
       `}
     >
-      <div className="flex items-center justify-between mb-2">
+      <div className="flex items-center justify-between mb-2  ">
         <div className="text-xs text-gray-600">{row.id}</div>
        
       </div>

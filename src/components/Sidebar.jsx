@@ -65,13 +65,13 @@ function Sidebar({ onDeleteSidebarItem }) {
   };
 
   return (
-    <div className="w-[200px] bg-gray-400 p-2 border-r-2 border-gray-300 rounded-lg flex flex-col">
-      <h3 className="flex items-center justify-center text-lg font-semibold mb-4 text-gray-700">
+    <div className="w-[200px] bg-gray-700 p-2 border-r-2 border-gray-300 rounded-lg flex flex-col">
+      <h3 className="flex items-center justify-center text-lg font-semibold mb-4 text-white">
         Sidebar
       </h3>
       <div className="space-y-2 flex-1 overflow-y-auto">
         {sidebarItems.map((item, index) => (
-          <div key={`${item.type}-${index}`} className="relative group">
+          <div key={`${item.type}-${index}`} className="relative group ">
             <DraggableSidebarItem
               item={item}
               index={index}

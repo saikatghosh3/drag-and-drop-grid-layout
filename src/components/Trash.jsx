@@ -40,13 +40,13 @@ function Trash({ onDrop, onDeleteComponent, onDeleteRow, onDeleteSidebarItem }) 
       className={`
         w-32 min-h-[120px] flex items-center justify-center mx-auto my-4
         border-2 rounded-lg transition-all cursor-pointer
-        ${isOver && canDrop ? 'border-red-600 bg-red-200 scale-105' : 'border-red-400 bg-red-500'}
+        ${isOver && canDrop ? 'border-red-600 bg-red-200 scale-105' : 'border-red-400 bg-linear-to-r from-red-300 to-gray-300 p-8 rounded-xl'}
       `}
       style={{ height: 'auto', minHeight: '120px' }}
     >
       <div className="text-center">
         <span className="text-2xl">🗑️</span>
-        <span className="text-sm font-semibold text-white block mt-1">TRASH</span>
+        <span className="text-sm font-semibold text-black block mt-1">TRASH</span>
       </div>
     </div>
   );
