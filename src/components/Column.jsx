@@ -53,7 +53,7 @@ function Column({ column, onDropItem, onItemClick, onRemoveItem, onMoveItem }) {
         columnRef.current = node;
         drop(node);
       }}
-      className={`
+      className={`  bg-linear-to-r from-red-200 to-gray-200  rounded-xl
         border-2 p-2 m-1 relative
         ${isOver ? "border-blue-500 bg-blue-50" : "border-blue-400 bg-white"}
         ${isResizing ? "select-none" : ""}
@@ -64,9 +64,9 @@ function Column({ column, onDropItem, onItemClick, onRemoveItem, onMoveItem }) {
         overflow: "auto",
       }}
     >
-      <div className="text-xs text-gray-600 mb-2">{column.id}</div>
+      <div className="text-xs text-gray-600 mb-2   ">{column.id}</div>
 
-      <div className="space-y-2">
+      <div className="space-y-2    ">
         {column.children?.map((child, index) => (
           <div key={child.id}>
             <DraggableItem
