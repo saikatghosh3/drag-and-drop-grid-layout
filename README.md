@@ -1,16 +1,56 @@
-# React + Vite
+React Drag and Drop Grid Layout
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A dynamic and customizable React-based drag and drop grid layout system built using React DnD and TailwindCSS.
+This tool allows users to create rows, insert columns, reorder sidebar items, and update the layout visually in real time.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+ Features
+✅ 1. Create Empty Rows Anywhere
 
-## React Compiler
+Users can create empty rows at any position inside the layout — top, middle, or bottom.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+✅ 2. Multiple Columns Inside a Row
 
-## Expanding the ESLint configuration
+Each row can contain multiple columns, and columns can be added dynamically.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+✅ 3. Drag and Drop Sidebar Items
+
+Items inside the sidebar can be reordered using drag and drop.
+
+✅ 4. Delete Items Inside the Layout
+
+Every item inside the main container (row, column, or element) can be deleted at any time.
+
+✅ 5. Live Layout Preview
+
+Any change made (add, delete, reorder, insert) is instantly reflected in the layout JSON text shown below the editor.
+
+
+Live Url : https://drag-and-drop-grid-layout.vercel.app/
+
+
+🎯 How It Works
+
+###✔ Drag and Drop
+
+React DnD handles dragging rows, columns, and sidebar items.
+
+The HTML5Backend enables browser-native drag events.
+
+###✔ Dynamic Layout JSON
+Every action updates a layout structure like:
+
+
+{
+  "layout": [
+    {
+      "type": "Row",
+      "columns": [
+        {
+          "type": "Column",
+          "content": []
+        }
+      ]
+    }
+  ]
+}
